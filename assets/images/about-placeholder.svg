@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A9BC9E"/>
+      <stop offset="100%" stop-color="#8FA487"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#ffffff" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="url(#g)"/>
+  <rect width="900" height="1100" fill="url(#dots)"/>
+  <g opacity="0.9">
+    <circle cx="450.0" cy="532.0" r="30" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+  </g>
+  <text x="50%" y="564.0" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="600" letter-spacing="1">ABOUT IMAGE</text>
+  <text x="50%" y="590.0" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" opacity="0.85">サロン内観 仮画像</text>
+</svg>
